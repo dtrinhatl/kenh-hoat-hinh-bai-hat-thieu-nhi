@@ -5,7 +5,7 @@
 - `tap-01-danh-rang/danh-rang-xinh-xinh-v2.mp4`: bản vui hơn (bản đầu: `danh-rang-xinh-xinh.mp4`); `tap-02-rua-tay/rua-tay-xa-phong.mp4`: tập 2; `thumbnail.jpg`: ảnh bìa; `nhac-nen.mp3`: nhạc không lời để thu giọng thật.
 - `tap-01-danh-rang/kich-ban-va-prompt.md`: kịch bản và prompt từng cảnh.
 - `ke-hoach-dang.md`: lịch và lời 4 bài tiếp theo.
-- `dang-youtube/`: tải lên và hẹn giờ thứ Ba và thứ Sáu, 18:00; điền `KENH` trước khi dùng.
+- `dang-youtube/`: tải lên và hẹn giờ thứ Ba và thứ Sáu, 18:00; chỉ đăng lên kênh ghi ở `KENH`.
 
 ## Dựng lại video sau khi sửa lời trong `song.json`
 

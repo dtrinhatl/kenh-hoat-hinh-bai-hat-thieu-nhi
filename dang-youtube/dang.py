@@ -8,7 +8,7 @@ import json,sys
 from datetime import datetime,timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
-KENH=""        # điền đúng tên kênh thiếu nhi, ví dụ "Bé Na & Cún Bông"
+KENH="William15golf"   # tên kênh được phép đăng
 NGAY=(1,4)     # 0=thứ Hai ... 1=thứ Ba, 4=thứ Sáu
 H=Path(__file__).parent; Q=H/"lich.json"; q=json.loads(Q.read_text("utf8")); VN=ZoneInfo("Asia/Ho_Chi_Minh")
 used={datetime.fromisoformat(v["publish_at"]).date() for v in q if v["publish_at"]}; day=datetime.now(VN)
