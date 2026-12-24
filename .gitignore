@@ -1,0 +1,14 @@
+# khoá đăng nhập
+token.json
+client_secret*.json
+.env*
+# file dựng ra
+*.mp4
+*.wav
+*.zip
+timeline.json
+__pycache__/
+node_modules/
+# giọng đọc tải về
+*.onnx
+*.onnx.json

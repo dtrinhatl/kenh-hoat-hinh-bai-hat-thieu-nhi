@@ -1,0 +1,676 @@
+{
+ "title": "Đánh Răng Xinh Xinh",
+ "bpm": 132,
+ "sections": [
+  {
+   "id": "mo-dau",
+   "scene": "hook",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "bong",
+     "text": "Suỵt! Các bạn có nghe thấy gì không? Có ai đó đang khoét hang trong răng của Bé Na!"
+    },
+    {
+     "who": "sau",
+     "text": "Hí hí hí! Kẹo ngọt quá! Tớ sẽ xây cả lâu đài kẹo ở đây!"
+    },
+    {
+     "who": "na",
+     "text": "Ơ? Ai đang ở trong răng của tớ thế?"
+    }
+   ]
+  },
+  {
+   "id": "loi-1",
+   "scene": "morning",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Ông mặt trời vừa thức dậy",
+     "notes": [
+      "G4",
+      "E4",
+      "E4",
+      "F4",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Gà trống gáy ò ó o",
+     "notes": [
+      "E4",
+      "G4",
+      "G4",
+      "D4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Bé Na chạy vào phòng tắm",
+     "notes": [
+      "C5",
+      "A4",
+      "E4",
+      "F4",
+      "F4",
+      "A4"
+     ]
+    },
+    {
+     "text": "Cười một cái thật là to",
+     "notes": [
+      "D4",
+      "D4",
+      "G4",
+      "E4",
+      "E4",
+      "C5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-1",
+   "scene": "brush",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "G",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Chải chải chải, xoay xoay tròn",
+     "notes": [
+      "E4",
+      "F4",
+      "G4",
+      "A4",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Hàm răng trắng, miệng thơm ngon",
+     "notes": [
+      "D4",
+      "G4",
+      "B4",
+      "D4",
+      "G4",
+      "B4"
+     ]
+    },
+    {
+     "text": "Sáng một lần, tối một lần",
+     "notes": [
+      "C5",
+      "A4",
+      "A4",
+      "C5",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Sâu răng chạy mất, bé cười giòn",
+     "notes": [
+      "G4",
+      "G4",
+      "D4",
+      "G4",
+      "E5",
+      "C5",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "sau-rang",
+   "scene": "foam",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "sau",
+     "text": "Ối ối ối! Nhột quá! Hí hí hí! Ai cù lét tớ thế?"
+    },
+    {
+     "who": "na",
+     "text": "Kem đánh răng đấy! Chỉ bằng hạt đậu thôi nhé!"
+    },
+    {
+     "who": "bong",
+     "text": "Gâu gâu! Ơ kìa, sao tớ lại chải nhầm cái đuôi thế này?"
+    }
+   ]
+  },
+  {
+   "id": "loi-2",
+   "scene": "teeth",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Chải hàm trên từ trên xuống",
+     "notes": [
+      "E4",
+      "E4",
+      "G4",
+      "F4",
+      "A4",
+      "C5"
+     ]
+    },
+    {
+     "text": "Chải hàm dưới từ dưới lên",
+     "notes": [
+      "E4",
+      "E4",
+      "G4",
+      "D4",
+      "G4",
+      "B4"
+     ]
+    },
+    {
+     "text": "Mặt trong, mặt ngoài sạch bóng",
+     "notes": [
+      "E4",
+      "A4",
+      "E4",
+      "F4",
+      "F4",
+      "A4"
+     ]
+    },
+    {
+     "text": "Kẽ răng nhỏ cũng đừng quên",
+     "notes": [
+      "G4",
+      "G4",
+      "D4",
+      "E4",
+      "E4",
+      "C5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-2",
+   "scene": "stage",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "G",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Chải chải chải, xoay xoay tròn",
+     "notes": [
+      "E4",
+      "F4",
+      "G4",
+      "A4",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Hàm răng trắng, miệng thơm ngon",
+     "notes": [
+      "D4",
+      "G4",
+      "B4",
+      "D4",
+      "G4",
+      "B4"
+     ]
+    },
+    {
+     "text": "Sáng một lần, tối một lần",
+     "notes": [
+      "C5",
+      "A4",
+      "A4",
+      "C5",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Sâu răng chạy mất, bé cười giòn",
+     "notes": [
+      "G4",
+      "G4",
+      "D4",
+      "G4",
+      "E5",
+      "C5",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "dem",
+   "scene": "count",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "bong",
+     "text": "Đủ hai phút chưa nhỉ? Tớ chải đến rụng cả lông rồi!"
+    },
+    {
+     "who": "na",
+     "text": "Cùng đếm nhé! Một! Hai! Ba! Bốn! Năm!"
+    },
+    {
+     "who": "sau",
+     "text": "Thôi thôi, tớ thua rồi! Tớ dọn nhà đi đây!"
+    }
+   ]
+  },
+  {
+   "id": "loi-3",
+   "scene": "mirror",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Nhổ bọt ra, đừng nuốt nhé",
+     "notes": [
+      "E4",
+      "E4",
+      "G4",
+      "F4",
+      "A4",
+      "A4"
+     ]
+    },
+    {
+     "text": "Lau khô miệng, ngó gương nào",
+     "notes": [
+      "G4",
+      "G4",
+      "E4",
+      "G4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Hàm răng bé cười lấp lánh",
+     "notes": [
+      "E4",
+      "A4",
+      "C5",
+      "F4",
+      "A4",
+      "C5"
+     ]
+    },
+    {
+     "text": "Sáng như ngàn vạn vì sao",
+     "notes": [
+      "B4",
+      "G4",
+      "D4",
+      "E4",
+      "E4",
+      "C5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-3",
+   "scene": "garden",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "G",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Chải chải chải, xoay xoay tròn",
+     "notes": [
+      "E4",
+      "F4",
+      "G4",
+      "A4",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Hàm răng trắng, miệng thơm ngon",
+     "notes": [
+      "D4",
+      "G4",
+      "B4",
+      "D4",
+      "G4",
+      "B4"
+     ]
+    },
+    {
+     "text": "Sáng một lần, tối một lần",
+     "notes": [
+      "C5",
+      "A4",
+      "A4",
+      "C5",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Sâu răng chạy mất, bé cười giòn",
+     "notes": [
+      "G4",
+      "G4",
+      "D4",
+      "G4",
+      "E5",
+      "C5",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "nhay",
+   "scene": "dance",
+   "type": "dance",
+   "bars": 8,
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "C",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [],
+   "shouts": [
+    {
+     "beat": 0.5,
+     "who": "na",
+     "text": "Nhảy cùng Bé Na nào!"
+    },
+    {
+     "beat": 8,
+     "who": "na",
+     "text": "Xoay xoay xoay!"
+    },
+    {
+     "beat": 16,
+     "who": "bong",
+     "text": "Lắc lắc cái đuôi!"
+    },
+    {
+     "beat": 23.6,
+     "who": "sau",
+     "text": "Cho tớ nhảy với!"
+    },
+    {
+     "beat": 28,
+     "who": "na",
+     "text": "Đánh răng đi đã nhé!"
+    }
+   ]
+  },
+  {
+   "id": "dk-4",
+   "scene": "garden2",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "G",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Chải chải chải, xoay xoay tròn",
+     "notes": [
+      "E4",
+      "F4",
+      "G4",
+      "A4",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Hàm răng trắng, miệng thơm ngon",
+     "notes": [
+      "D4",
+      "G4",
+      "B4",
+      "D4",
+      "G4",
+      "B4"
+     ]
+    },
+    {
+     "text": "Sáng một lần, tối một lần",
+     "notes": [
+      "C5",
+      "A4",
+      "A4",
+      "C5",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Sâu răng chạy mất, bé cười giòn",
+     "notes": [
+      "G4",
+      "G4",
+      "D4",
+      "G4",
+      "E5",
+      "C5",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ],
+   "shift": 2
+  },
+  {
+   "id": "ket",
+   "scene": "bye",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "na",
+     "text": "Răng sạch rồi! Các bạn ơi, hôm nay bạn đã đánh răng chưa?"
+    },
+    {
+     "who": "bong",
+     "text": "Tối nay nhớ chải răng nhé! Đừng chải nhầm cái đuôi nha! Gâu!"
+    },
+    {
+     "who": "na",
+     "text": "Tạm biệt! Hẹn gặp lại các bạn!"
+    }
+   ]
+  },
+  {
+   "id": "the-ket",
+   "scene": "end",
+   "type": "end",
+   "bars": 2,
+   "lines": [],
+   "shouts": [
+    {
+     "beat": 0.8,
+     "who": "sau",
+     "text": "Tớ cũng đánh răng đây!"
+    }
+   ]
+  }
+ ]
+}

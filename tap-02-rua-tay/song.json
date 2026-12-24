@@ -1,0 +1,677 @@
+{
+ "title": "Rửa Tay Xà Phòng",
+ "bpm": 126,
+ "sections": [
+  {
+   "id": "mo-dau",
+   "scene": "hook2",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "bong",
+     "text": "Ơ kìa! Các bạn ơi, sao trên tay Bé Na lại có dấu chân tí hon thế này?"
+    },
+    {
+     "who": "sau",
+     "text": "Hí hí hí! Bàn tay này là cầu trượt của tớ! Vui quá là vui!"
+    },
+    {
+     "who": "na",
+     "text": "Ơ? Ai đang trượt trên tay tớ thế?"
+    }
+   ]
+  },
+  {
+   "id": "loi-1",
+   "scene": "play2",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Đi chơi về, tay lấm lem",
+     "notes": [
+      "G4",
+      "G4",
+      "E4",
+      "F4",
+      "C5",
+      "A4"
+     ]
+    },
+    {
+     "text": "Vi khuẩn trốn, mắt không thấy",
+     "notes": [
+      "G4",
+      "E4",
+      "G4",
+      "B4",
+      "G4",
+      "B4"
+     ]
+    },
+    {
+     "text": "Mở vòi nước, làm ướt tay",
+     "notes": [
+      "A4",
+      "E4",
+      "C5",
+      "F4",
+      "C5",
+      "A4"
+     ]
+    },
+    {
+     "text": "Xoa xà phòng, bọt bay bay",
+     "notes": [
+      "G4",
+      "D4",
+      "D4",
+      "E4",
+      "G4",
+      "C5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-1",
+   "scene": "brush",
+   "type": "song",
+   "chords": [
+    "C",
+    "Am",
+    "F",
+    "G",
+    "F",
+    "G",
+    "C",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Rửa rửa rửa, xoa xoa đều",
+     "notes": [
+      "G4",
+      "E4",
+      "G4",
+      "C5",
+      "C5",
+      "A4"
+     ]
+    },
+    {
+     "text": "Bọt trắng xóa, bé rất yêu",
+     "notes": [
+      "F4",
+      "A4",
+      "C5",
+      "B4",
+      "D5",
+      "B4"
+     ]
+    },
+    {
+     "text": "Trước khi ăn, sau khi chơi",
+     "notes": [
+      "C5",
+      "A4",
+      "A4",
+      "B4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Vi khuẩn trôi mất, tay sạch rồi",
+     "notes": [
+      "G4",
+      "E4",
+      "G4",
+      "C5",
+      "E5",
+      "C5",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "vi-khuan",
+   "scene": "foam2",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "sau",
+     "text": "Ối ối ối! Trơn quá! Ai đổ bọt vào cầu trượt của tớ thế?"
+    },
+    {
+     "who": "na",
+     "text": "Xà phòng đấy! Thơm lắm nhé!"
+    },
+    {
+     "who": "bong",
+     "text": "Gâu gâu! Ơ kìa, sao tớ lại thành con cừu bọt thế này?"
+    }
+   ]
+  },
+  {
+   "id": "loi-2",
+   "scene": "hands2",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Lòng bàn tay, xoa thật kỹ",
+     "notes": [
+      "E4",
+      "E4",
+      "G4",
+      "A4",
+      "F4",
+      "A4"
+     ]
+    },
+    {
+     "text": "Mu bàn tay, chớ có quên",
+     "notes": [
+      "G4",
+      "E4",
+      "G4",
+      "B4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Từng kẽ ngón, từng móng nhỏ",
+     "notes": [
+      "E4",
+      "A4",
+      "C5",
+      "F4",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Xả nước mát, lau khô liền",
+     "notes": [
+      "D4",
+      "G4",
+      "B4",
+      "G4",
+      "G4",
+      "E4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-2",
+   "scene": "stage",
+   "type": "song",
+   "chords": [
+    "C",
+    "Am",
+    "F",
+    "G",
+    "F",
+    "G",
+    "C",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Rửa rửa rửa, xoa xoa đều",
+     "notes": [
+      "G4",
+      "E4",
+      "G4",
+      "C5",
+      "C5",
+      "A4"
+     ]
+    },
+    {
+     "text": "Bọt trắng xóa, bé rất yêu",
+     "notes": [
+      "F4",
+      "A4",
+      "C5",
+      "B4",
+      "D5",
+      "B4"
+     ]
+    },
+    {
+     "text": "Trước khi ăn, sau khi chơi",
+     "notes": [
+      "C5",
+      "A4",
+      "A4",
+      "B4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Vi khuẩn trôi mất, tay sạch rồi",
+     "notes": [
+      "G4",
+      "E4",
+      "G4",
+      "C5",
+      "E5",
+      "C5",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "dem",
+   "scene": "count",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "bong",
+     "text": "Rửa hai mươi giây cơ à? Tớ có tận bốn chân đấy!"
+    },
+    {
+     "who": "na",
+     "text": "Cùng đếm nhé! Một! Hai! Ba! Bốn! Năm!"
+    },
+    {
+     "who": "sau",
+     "text": "Thôi thôi, tớ trôi mất rồi! Tớ dọn nhà đi đây!"
+    }
+   ]
+  },
+  {
+   "id": "loi-3",
+   "scene": "show2",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Giơ tay lên, cùng khoe nào",
+     "notes": [
+      "G4",
+      "G4",
+      "G4",
+      "F4",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Mười ngón nhỏ, mười ngôi sao",
+     "notes": [
+      "E4",
+      "G4",
+      "E4",
+      "D4",
+      "G4",
+      "B4"
+     ]
+    },
+    {
+     "text": "Tay thơm phức, mời cả nhà",
+     "notes": [
+      "A4",
+      "A4",
+      "C5",
+      "F4",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Cùng ăn cơm, vui hát ca",
+     "notes": [
+      "D4",
+      "G4",
+      "G4",
+      "E4",
+      "G4",
+      "C5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-3",
+   "scene": "garden",
+   "type": "song",
+   "chords": [
+    "C",
+    "Am",
+    "F",
+    "G",
+    "F",
+    "G",
+    "C",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Rửa rửa rửa, xoa xoa đều",
+     "notes": [
+      "G4",
+      "E4",
+      "G4",
+      "C5",
+      "C5",
+      "A4"
+     ]
+    },
+    {
+     "text": "Bọt trắng xóa, bé rất yêu",
+     "notes": [
+      "F4",
+      "A4",
+      "C5",
+      "B4",
+      "D5",
+      "B4"
+     ]
+    },
+    {
+     "text": "Trước khi ăn, sau khi chơi",
+     "notes": [
+      "C5",
+      "A4",
+      "A4",
+      "B4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Vi khuẩn trôi mất, tay sạch rồi",
+     "notes": [
+      "G4",
+      "E4",
+      "G4",
+      "C5",
+      "E5",
+      "C5",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "nhay",
+   "scene": "dance",
+   "type": "dance",
+   "bars": 8,
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "C",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [],
+   "shouts": [
+    {
+     "beat": 0.5,
+     "who": "na",
+     "text": "Giơ tay lên nhảy nào!"
+    },
+    {
+     "beat": 8,
+     "who": "na",
+     "text": "Xoay xoay xoay!"
+    },
+    {
+     "beat": 16,
+     "who": "bong",
+     "text": "Lắc lắc cái đuôi!"
+    },
+    {
+     "beat": 23.6,
+     "who": "sau",
+     "text": "Cho tớ nhảy với!"
+    },
+    {
+     "beat": 28,
+     "who": "na",
+     "text": "Rửa tay đi đã nhé!"
+    }
+   ]
+  },
+  {
+   "id": "dk-4",
+   "scene": "garden2",
+   "type": "song",
+   "chords": [
+    "C",
+    "Am",
+    "F",
+    "G",
+    "F",
+    "G",
+    "C",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Rửa rửa rửa, xoa xoa đều",
+     "notes": [
+      "G4",
+      "E4",
+      "G4",
+      "C5",
+      "C5",
+      "A4"
+     ]
+    },
+    {
+     "text": "Bọt trắng xóa, bé rất yêu",
+     "notes": [
+      "F4",
+      "A4",
+      "C5",
+      "B4",
+      "D5",
+      "B4"
+     ]
+    },
+    {
+     "text": "Trước khi ăn, sau khi chơi",
+     "notes": [
+      "C5",
+      "A4",
+      "A4",
+      "B4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Vi khuẩn trôi mất, tay sạch rồi",
+     "notes": [
+      "G4",
+      "E4",
+      "G4",
+      "C5",
+      "E5",
+      "C5",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ],
+   "shift": 2
+  },
+  {
+   "id": "ket",
+   "scene": "bye",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "na",
+     "text": "Tay sạch rồi! Các bạn ơi, hôm nay bạn đã rửa tay chưa?"
+    },
+    {
+     "who": "bong",
+     "text": "Nhớ rửa tay trước khi ăn nhé! Cả bốn chân luôn nha! Gâu!"
+    },
+    {
+     "who": "na",
+     "text": "Tạm biệt! Hẹn gặp lại các bạn!"
+    }
+   ]
+  },
+  {
+   "id": "the-ket",
+   "scene": "end",
+   "type": "end",
+   "bars": 2,
+   "lines": [],
+   "shouts": [
+    {
+     "beat": 0.8,
+     "who": "sau",
+     "text": "Tớ cũng rửa tay đây!"
+    }
+   ]
+  }
+ ],
+ "ep": 2
+}
