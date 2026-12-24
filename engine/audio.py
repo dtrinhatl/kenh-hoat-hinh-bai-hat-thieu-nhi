@@ -109,17 +109,19 @@ def swp(f0,f1,du,dec,wob=0,wr=0):
     t_=np.arange(int(du*R))/R; f=f0*(f1/f0)**(t_/du)*(1+wob*np.sin(2*np.pi*wr*t_)*np.exp(-t_*4)); return np.sin(2*np.pi*np.cumsum(f)/R)*np.exp(-t_/dec)*np.minimum(1,t_/.004)*np.minimum(1,(du-t_)/.01)
 def whoosh():
     q=rg.standard_normal(int(.45*R)); q=np.convolve(q,np.ones(9)/9,'same'); return q*np.sin(np.linspace(0,np.pi,len(q)))**2
-FX=dict(boing=lambda:swp(190,330,.5,.18,.35,13)*.16,pop=lambda:swp(420,1300,.09,.05)*.2,whoosh=lambda:whoosh()*.13,up=lambda:swp(420,1500,.7,1.2,.03,7)*.07,down=lambda:swp(1500,300,.8,1.2,.03,7)*.08,ding=lambda:(swp(2093,2093,.8,.25)+swp(3136,3136,.8,.2)+swp(4186,4186,.8,.15))*.04)
+FX=dict(boing=lambda:swp(190,330,.5,.18,.35,13)*.16,pop=lambda:swp(420,1300,.09,.05)*.2,whoosh=lambda:whoosh()*.13,up=lambda:swp(420,1500,.7,1.2,.03,7)*.07,down=lambda:swp(1500,300,.8,1.2,.03,7)*.08,drum=lambda:swp(130,58,.35,.12)*.3,ding=lambda:(swp(2093,2093,.8,.25)+swp(3136,3136,.8,.2)+swp(4186,4186,.8,.15))*.04)
 def sfx(k,at): put(fx,FX[k](),max(0,at))
 for l in talks:
     if l["who"]=="sau": sfx("boing",l["start"]-.35)
     elif l["start"]>5: sfx("pop",l["start"]-.2)
 for s,sc in zip(song["sections"],secs):
     if sc["start"]>0: sfx("whoosh",sc["start"]-.22)
-    if s["scene"] in("mirror","show2"):
+    if s["scene"] in("mirror","show2","power3"):
         for b in(16,20,24): sfx("ding",sc["start"]+b*B)
     if s["scene"]=="brush": sfx("up",sc["start"]+24*B)
     if s["scene"]=="count": sfx("down",sc["end"]-1.3)
+    if s["scene"]=="hook3":
+        for b in range(0,12): sfx("drum",sc["start"]+b*B); sfx("drum",sc["start"]+(b+.5)*B) if b%4==3 else None
     if s["scene"]=="dance":
         for b in(8,10,12,14): sfx("up",sc["start"]+b*B)
         sfx("boing",sc["start"]+23*B)

@@ -1,0 +1,677 @@
+{
+ "title": "Rau Củ Đi Diễu Hành",
+ "bpm": 128,
+ "sections": [
+  {
+   "id": "mo-dau",
+   "scene": "hook3",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "bong",
+     "text": "Suỵt! Trong tủ lạnh có tiếng trống! Ai đang ở trong đó thế?"
+    },
+    {
+     "who": "sau",
+     "text": "Tùng tùng tùng! Đội rau củ, tập hợp! Đi đều, bước!"
+    },
+    {
+     "who": "na",
+     "text": "Ơ! Rau củ biết diễu hành kìa!"
+    }
+   ]
+  },
+  {
+   "id": "loi-1",
+   "scene": "parade3",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Anh cà rốt mặc áo cam",
+     "notes": [
+      "G4",
+      "E4",
+      "G4",
+      "F4",
+      "C5",
+      "A4"
+     ]
+    },
+    {
+     "text": "Cô bắp cải bước nhịp nhàng",
+     "notes": [
+      "G4",
+      "C5",
+      "G4",
+      "B4",
+      "G4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Bạn cà chua má đỏ hồng",
+     "notes": [
+      "A4",
+      "E4",
+      "A4",
+      "C5",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Bước ra phố, đi thật đông",
+     "notes": [
+      "B4",
+      "G4",
+      "B4",
+      "G4",
+      "E4",
+      "C5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-1",
+   "scene": "eat3",
+   "type": "song",
+   "chords": [
+    "F",
+    "C",
+    "G",
+    "C",
+    "F",
+    "C",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Măm măm măm, nhai nhai đều",
+     "notes": [
+      "A4",
+      "A4",
+      "C5",
+      "G4",
+      "G4",
+      "E4"
+     ]
+    },
+    {
+     "text": "Rau xanh mướt, bé rất yêu",
+     "notes": [
+      "G4",
+      "G4",
+      "B4",
+      "C5",
+      "E5",
+      "C5"
+     ]
+    },
+    {
+     "text": "Một miếng nhỏ, thêm miếng to",
+     "notes": [
+      "F4",
+      "A4",
+      "F4",
+      "G4",
+      "C5",
+      "G4"
+     ]
+    },
+    {
+     "text": "Bụng bé vui quá, reo ò o",
+     "notes": [
+      "D4",
+      "B4",
+      "G4",
+      "B4",
+      "C5",
+      "G4",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "ca-rot",
+   "scene": "kitchen3",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "sau",
+     "text": "Ăn tớ đi! Giòn tan, ngọt lịm, lại còn đẹp trai nữa!"
+    },
+    {
+     "who": "na",
+     "text": "Măm măm măm! Ngon quá đi mất!"
+    },
+    {
+     "who": "bong",
+     "text": "Gâu gâu! Ơ kìa, ai đội bắp cải lên đầu tớ thế này?"
+    }
+   ]
+  },
+  {
+   "id": "loi-2",
+   "scene": "power3",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Rau giúp bé da hồng hào",
+     "notes": [
+      "G4",
+      "C5",
+      "C5",
+      "A4",
+      "F4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Củ giúp bé mắt sáng sao",
+     "notes": [
+      "E4",
+      "G4",
+      "C5",
+      "B4",
+      "D5",
+      "B4"
+     ]
+    },
+    {
+     "text": "Ăn nhiều màu như cầu vồng",
+     "notes": [
+      "A4",
+      "E4",
+      "E4",
+      "A4",
+      "F4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Khỏe như voi, chạy ngoài đồng",
+     "notes": [
+      "D4",
+      "G4",
+      "B4",
+      "E4",
+      "E4",
+      "C4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-2",
+   "scene": "stage",
+   "type": "song",
+   "chords": [
+    "F",
+    "C",
+    "G",
+    "C",
+    "F",
+    "C",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Măm măm măm, nhai nhai đều",
+     "notes": [
+      "A4",
+      "A4",
+      "C5",
+      "G4",
+      "G4",
+      "E4"
+     ]
+    },
+    {
+     "text": "Rau xanh mướt, bé rất yêu",
+     "notes": [
+      "G4",
+      "G4",
+      "B4",
+      "C5",
+      "E5",
+      "C5"
+     ]
+    },
+    {
+     "text": "Một miếng nhỏ, thêm miếng to",
+     "notes": [
+      "F4",
+      "A4",
+      "F4",
+      "G4",
+      "C5",
+      "G4"
+     ]
+    },
+    {
+     "text": "Bụng bé vui quá, reo ò o",
+     "notes": [
+      "D4",
+      "B4",
+      "G4",
+      "B4",
+      "C5",
+      "G4",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "dem",
+   "scene": "count3",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "bong",
+     "text": "Hôm nay mình ăn mấy màu nhỉ? Tớ đếm hoài không xong!"
+    },
+    {
+     "who": "na",
+     "text": "Cùng đếm nhé! Cam! Xanh! Đỏ! Tím! Vàng!"
+    },
+    {
+     "who": "sau",
+     "text": "Hoan hô! Đủ năm màu rồi! Tùng tùng tùng!"
+    }
+   ]
+  },
+  {
+   "id": "loi-3",
+   "scene": "show3",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Bé ăn hết một bát đầy",
+     "notes": [
+      "C5",
+      "G4",
+      "C5",
+      "F4",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Cún xin thêm một củ đây",
+     "notes": [
+      "C5",
+      "G4",
+      "G4",
+      "D4",
+      "D4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Đội rau củ vỗ tay vang",
+     "notes": [
+      "E4",
+      "A4",
+      "E4",
+      "C5",
+      "A4",
+      "A4"
+     ]
+    },
+    {
+     "text": "Cả nhà cười thật rộn ràng",
+     "notes": [
+      "G4",
+      "D4",
+      "D4",
+      "E4",
+      "E4",
+      "C4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-3",
+   "scene": "garden",
+   "type": "song",
+   "chords": [
+    "F",
+    "C",
+    "G",
+    "C",
+    "F",
+    "C",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Măm măm măm, nhai nhai đều",
+     "notes": [
+      "A4",
+      "A4",
+      "C5",
+      "G4",
+      "G4",
+      "E4"
+     ]
+    },
+    {
+     "text": "Rau xanh mướt, bé rất yêu",
+     "notes": [
+      "G4",
+      "G4",
+      "B4",
+      "C5",
+      "E5",
+      "C5"
+     ]
+    },
+    {
+     "text": "Một miếng nhỏ, thêm miếng to",
+     "notes": [
+      "F4",
+      "A4",
+      "F4",
+      "G4",
+      "C5",
+      "G4"
+     ]
+    },
+    {
+     "text": "Bụng bé vui quá, reo ò o",
+     "notes": [
+      "D4",
+      "B4",
+      "G4",
+      "B4",
+      "C5",
+      "G4",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "nhay",
+   "scene": "dance",
+   "type": "dance",
+   "bars": 8,
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "C",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [],
+   "shouts": [
+    {
+     "beat": 0.5,
+     "who": "na",
+     "text": "Diễu hành cùng Bé Na nào!"
+    },
+    {
+     "beat": 8,
+     "who": "na",
+     "text": "Xoay xoay xoay!"
+    },
+    {
+     "beat": 16,
+     "who": "bong",
+     "text": "Lắc lắc cái đuôi!"
+    },
+    {
+     "beat": 23.6,
+     "who": "sau",
+     "text": "Cho tớ nhảy với!"
+    },
+    {
+     "beat": 28,
+     "who": "na",
+     "text": "Ăn rau rồi nhảy tiếp!"
+    }
+   ]
+  },
+  {
+   "id": "dk-4",
+   "scene": "garden2",
+   "type": "song",
+   "chords": [
+    "F",
+    "C",
+    "G",
+    "C",
+    "F",
+    "C",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Măm măm măm, nhai nhai đều",
+     "notes": [
+      "A4",
+      "A4",
+      "C5",
+      "G4",
+      "G4",
+      "E4"
+     ]
+    },
+    {
+     "text": "Rau xanh mướt, bé rất yêu",
+     "notes": [
+      "G4",
+      "G4",
+      "B4",
+      "C5",
+      "E5",
+      "C5"
+     ]
+    },
+    {
+     "text": "Một miếng nhỏ, thêm miếng to",
+     "notes": [
+      "F4",
+      "A4",
+      "F4",
+      "G4",
+      "C5",
+      "G4"
+     ]
+    },
+    {
+     "text": "Bụng bé vui quá, reo ò o",
+     "notes": [
+      "D4",
+      "B4",
+      "G4",
+      "B4",
+      "C5",
+      "G4",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ],
+   "shift": 2
+  },
+  {
+   "id": "ket",
+   "scene": "bye",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "na",
+     "text": "Ngon quá! Các bạn ơi, hôm nay bạn đã ăn rau chưa?"
+    },
+    {
+     "who": "bong",
+     "text": "Nhớ ăn thật nhiều màu nhé! Đừng đội bắp cải như tớ nha! Gâu!"
+    },
+    {
+     "who": "na",
+     "text": "Tạm biệt! Hẹn gặp lại các bạn!"
+    }
+   ]
+  },
+  {
+   "id": "the-ket",
+   "scene": "end",
+   "type": "end",
+   "bars": 2,
+   "lines": [],
+   "shouts": [
+    {
+     "beat": 0.8,
+     "who": "sau",
+     "text": "Hẹn gặp ở bữa cơm nhé!"
+    }
+   ]
+  }
+ ],
+ "ep": 3
+}

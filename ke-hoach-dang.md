@@ -1,12 +1,14 @@
 # Lịch: 2 bài mỗi tuần (thứ Ba và thứ Sáu, 18:00)
 
-| Tuần | Thứ Ba | Thứ Sáu |
+| Ngày | Bài | Tình trạng |
 |---|---|---|
-| 1 | Đánh Răng Xinh Xinh (có video) | Rửa Tay Xà Phòng (có video) |
-| 2 | Rau Củ Đi Diễu Hành (có lời) | Dọn Đồ Chơi Về Nhà (có lời) |
-| 3 | Chúc Ngủ Ngon (có lời) | (bài mới) |
+| Thứ Sáu 25/12 | Đánh Răng Xinh Xinh | Có video |
+| Thứ Ba 29/12 | Rửa Tay Xà Phòng | Có video |
+| Thứ Sáu 1/1 | Rau Củ Đi Diễu Hành | Có video |
+| Thứ Ba 5/1 | Dọn Đồ Chơi Về Nhà | Có lời |
+| Thứ Sáu 8/1 | Chúc Ngủ Ngon | Có lời |
 
-Nếu bắt đầu giữa tuần thì bài đầu rơi vào ngày đăng gần nhất.
+Playlist: "Bé Na & Cún Bông | Nhạc Thiếu Nhi". Lời đã chốt của tập 1–3 nằm trong thư mục từng tập.
 
 Lời theo cùng khuôn với bài 1 (câu 6 tiếng, câu cuối điệp khúc 7 tiếng).
 
