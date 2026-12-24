@@ -116,10 +116,12 @@ for l in talks:
     elif l["start"]>5: sfx("pop",l["start"]-.2)
 for s,sc in zip(song["sections"],secs):
     if sc["start"]>0: sfx("whoosh",sc["start"]-.22)
-    if s["scene"] in("mirror","show2","power3"):
+    if s["scene"] in("mirror","show2","power3","clean4"):
         for b in(16,20,24): sfx("ding",sc["start"]+b*B)
     if s["scene"]=="brush": sfx("up",sc["start"]+24*B)
     if s["scene"]=="count": sfx("down",sc["end"]-1.3)
+    if s["scene"] in("tidy4","shelf4"):
+        for b in range(2,32,4): sfx("pop",sc["start"]+b*B)
     if s["scene"]=="hook3":
         for b in range(0,12): sfx("drum",sc["start"]+b*B); sfx("drum",sc["start"]+(b+.5)*B) if b%4==3 else None
     if s["scene"]=="dance":

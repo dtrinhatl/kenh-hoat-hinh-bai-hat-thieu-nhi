@@ -1,0 +1,677 @@
+{
+ "title": "Dọn Đồ Chơi Về Nhà",
+ "bpm": 130,
+ "sections": [
+  {
+   "id": "mo-dau",
+   "scene": "hook4",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "bong",
+     "text": "Suỵt! Các bạn có nghe thấy không? Ai đang khóc dưới gầm giường thế nhỉ?"
+    },
+    {
+     "who": "sau",
+     "text": "Hu hu hu! Tớ là Gấu Bông đây! Tớ lạc đường về nhà rồi!"
+    },
+    {
+     "who": "na",
+     "text": "Ôi, Gấu Bông ơi! Phòng bừa quá là bừa!"
+    }
+   ]
+  },
+  {
+   "id": "loi-1",
+   "scene": "mess4",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Chú gấu bông nằm dưới giường",
+     "notes": [
+      "G4",
+      "C5",
+      "G4",
+      "F4",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Xe cứu hỏa nằm góc tường",
+     "notes": [
+      "G4",
+      "C5",
+      "E4",
+      "D4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Khối gỗ nhỏ lăn khắp nhà",
+     "notes": [
+      "C5",
+      "A4",
+      "E4",
+      "A4",
+      "C5",
+      "F4"
+     ]
+    },
+    {
+     "text": "Ai cũng nhớ nhà của ta",
+     "notes": [
+      "G4",
+      "B4",
+      "D5",
+      "E4",
+      "E4",
+      "C5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-1",
+   "scene": "tidy4",
+   "type": "song",
+   "chords": [
+    "C",
+    "G",
+    "Am",
+    "F",
+    "F",
+    "G",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Nhặt nhặt nhặt, xếp xếp vào",
+     "notes": [
+      "E4",
+      "G4",
+      "E4",
+      "B4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Đồ chơi thích, vẫy tay chào",
+     "notes": [
+      "E4",
+      "A4",
+      "C5",
+      "C5",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Mỗi bạn nhỏ một ngôi nhà",
+     "notes": [
+      "A4",
+      "F4",
+      "F4",
+      "D4",
+      "G4",
+      "D4"
+     ]
+    },
+    {
+     "text": "Căn phòng gọn quá, bé cười xòa",
+     "notes": [
+      "G4",
+      "D4",
+      "D4",
+      "B4",
+      "E5",
+      "G4",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "gau-bong",
+   "scene": "box4",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "sau",
+     "text": "Hi hi hi! Nhột quá! Đừng phủi bụi vào bụng tớ!"
+    },
+    {
+     "who": "na",
+     "text": "Gấu ơi, sạch rồi! Mình về giường nhé!"
+    },
+    {
+     "who": "bong",
+     "text": "Gâu gâu! Ơ kìa, sao tớ lại bị xếp vào thùng đồ chơi thế này?"
+    }
+   ]
+  },
+  {
+   "id": "loi-2",
+   "scene": "shelf4",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Sách về kệ, đứng thẳng hàng",
+     "notes": [
+      "C5",
+      "E4",
+      "E4",
+      "A4",
+      "F4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Bút về hộp, nằm gọn gàng",
+     "notes": [
+      "C5",
+      "G4",
+      "E4",
+      "G4",
+      "D4",
+      "D4"
+     ]
+    },
+    {
+     "text": "Gấu về giường, ôm một cái",
+     "notes": [
+      "C5",
+      "E4",
+      "E4",
+      "A4",
+      "F4",
+      "C5"
+     ]
+    },
+    {
+     "text": "Mai chơi tiếp, vui cả ngày",
+     "notes": [
+      "G4",
+      "G4",
+      "B4",
+      "C5",
+      "G4",
+      "E4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-2",
+   "scene": "stage",
+   "type": "song",
+   "chords": [
+    "C",
+    "G",
+    "Am",
+    "F",
+    "F",
+    "G",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Nhặt nhặt nhặt, xếp xếp vào",
+     "notes": [
+      "E4",
+      "G4",
+      "E4",
+      "B4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Đồ chơi thích, vẫy tay chào",
+     "notes": [
+      "E4",
+      "A4",
+      "C5",
+      "C5",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Mỗi bạn nhỏ một ngôi nhà",
+     "notes": [
+      "A4",
+      "F4",
+      "F4",
+      "D4",
+      "G4",
+      "D4"
+     ]
+    },
+    {
+     "text": "Căn phòng gọn quá, bé cười xòa",
+     "notes": [
+      "G4",
+      "D4",
+      "D4",
+      "B4",
+      "E5",
+      "G4",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "dem",
+   "scene": "count4",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "bong",
+     "text": "Còn mấy bạn chưa về nhà nhỉ? Tớ đếm bằng đuôi được không?"
+    },
+    {
+     "who": "na",
+     "text": "Cùng đếm nhé! Một! Hai! Ba! Bốn! Năm!"
+    },
+    {
+     "who": "sau",
+     "text": "Hoan hô! Các bạn về đủ hết rồi!"
+    }
+   ]
+  },
+  {
+   "id": "loi-3",
+   "scene": "clean4",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Sàn nhà sạch, chạy tung tăng",
+     "notes": [
+      "E4",
+      "G4",
+      "E4",
+      "F4",
+      "A4",
+      "C5"
+     ]
+    },
+    {
+     "text": "Không còn vấp, té lăn quăng",
+     "notes": [
+      "G4",
+      "E4",
+      "G4",
+      "B4",
+      "G4",
+      "B4"
+     ]
+    },
+    {
+     "text": "Cả căn phòng cười rạng rỡ",
+     "notes": [
+      "E4",
+      "A4",
+      "E4",
+      "F4",
+      "F4",
+      "A4"
+     ]
+    },
+    {
+     "text": "Đồ chơi ngủ dưới ánh trăng",
+     "notes": [
+      "D4",
+      "G4",
+      "D4",
+      "E4",
+      "G4",
+      "C5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-3",
+   "scene": "garden",
+   "type": "song",
+   "chords": [
+    "C",
+    "G",
+    "Am",
+    "F",
+    "F",
+    "G",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Nhặt nhặt nhặt, xếp xếp vào",
+     "notes": [
+      "E4",
+      "G4",
+      "E4",
+      "B4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Đồ chơi thích, vẫy tay chào",
+     "notes": [
+      "E4",
+      "A4",
+      "C5",
+      "C5",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Mỗi bạn nhỏ một ngôi nhà",
+     "notes": [
+      "A4",
+      "F4",
+      "F4",
+      "D4",
+      "G4",
+      "D4"
+     ]
+    },
+    {
+     "text": "Căn phòng gọn quá, bé cười xòa",
+     "notes": [
+      "G4",
+      "D4",
+      "D4",
+      "B4",
+      "E5",
+      "G4",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "nhay",
+   "scene": "dance",
+   "type": "dance",
+   "bars": 8,
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "C",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [],
+   "shouts": [
+    {
+     "beat": 0.5,
+     "who": "na",
+     "text": "Nhảy cùng đồ chơi nào!"
+    },
+    {
+     "beat": 8,
+     "who": "na",
+     "text": "Xoay xoay xoay!"
+    },
+    {
+     "beat": 16,
+     "who": "bong",
+     "text": "Lắc lắc cái đuôi!"
+    },
+    {
+     "beat": 23.6,
+     "who": "sau",
+     "text": "Cho tớ nhảy với!"
+    },
+    {
+     "beat": 28,
+     "who": "na",
+     "text": "Nhảy xong nhớ dọn nhé!"
+    }
+   ]
+  },
+  {
+   "id": "dk-4",
+   "scene": "garden2",
+   "type": "song",
+   "chords": [
+    "C",
+    "G",
+    "Am",
+    "F",
+    "F",
+    "G",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Nhặt nhặt nhặt, xếp xếp vào",
+     "notes": [
+      "E4",
+      "G4",
+      "E4",
+      "B4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Đồ chơi thích, vẫy tay chào",
+     "notes": [
+      "E4",
+      "A4",
+      "C5",
+      "C5",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Mỗi bạn nhỏ một ngôi nhà",
+     "notes": [
+      "A4",
+      "F4",
+      "F4",
+      "D4",
+      "G4",
+      "D4"
+     ]
+    },
+    {
+     "text": "Căn phòng gọn quá, bé cười xòa",
+     "notes": [
+      "G4",
+      "D4",
+      "D4",
+      "B4",
+      "E5",
+      "G4",
+      "C5"
+     ]
+    }
+   ],
+   "shouts": [
+    {
+     "beat": 3,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 11,
+     "who": "na",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 19,
+     "who": "bong",
+     "text": "Hây!",
+     "quiet": true
+    },
+    {
+     "beat": 31,
+     "who": "bong",
+     "text": "Gâu gâu!",
+     "quiet": true
+    }
+   ],
+   "shift": 2
+  },
+  {
+   "id": "ket",
+   "scene": "bye",
+   "type": "talk",
+   "lines": [
+    {
+     "who": "na",
+     "text": "Phòng gọn quá! Các bạn ơi, hôm nay bạn đã dọn đồ chơi chưa?"
+    },
+    {
+     "who": "bong",
+     "text": "Chơi xong nhớ dọn nhé! Nhưng đừng dọn cả tớ nha! Gâu!"
+    },
+    {
+     "who": "na",
+     "text": "Tạm biệt! Hẹn gặp lại các bạn!"
+    }
+   ]
+  },
+  {
+   "id": "the-ket",
+   "scene": "end",
+   "type": "end",
+   "bars": 2,
+   "lines": [],
+   "shouts": [
+    {
+     "beat": 0.8,
+     "who": "sau",
+     "text": "Tớ về nhà rồi!"
+    }
+   ]
+  }
+ ],
+ "ep": 4
+}
