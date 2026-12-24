@@ -14,6 +14,6 @@
 
 Cần: ffmpeg, fluidsynth + fluid-soundfont-gm, Node + playwright, Python với `numpy scipy soundfile pyworld mido piper-tts onnx`.
 Giọng: Piper vi_VN-vais1000 (dữ liệu CC BY 4.0, cần ghi nguồn). Phông Baloo 2 (OFL).
-Cảnh trong `engine/scenes.js` vẽ cho tập 1 đến 4; bài khác cần vẽ cảnh mới, nhân vật dùng lại được.
+Cảnh trong `engine/scenes.js` vẽ cho tập 1 đến 5; bài khác cần vẽ cảnh mới, nhân vật dùng lại được.
 
-Video (`.mp4`), âm thanh gộp (`.wav`) và `timeline.json` không nằm trong repo: chạy hai lệnh trên để tạo lại. Tập 2: thay bằng `tap-02-rua-tay` và `rua-tay-xa-phong.mp4`. Tập 3: `tap-03-rau-cu` và `rau-cu-di-dieu-hanh.mp4`. Tập 4: `tap-04-don-do-choi` và `don-do-choi-ve-nha.mp4`.
+Video (`.mp4`), âm thanh gộp (`.wav`) và `timeline.json` không nằm trong repo: chạy hai lệnh trên để tạo lại. Tập 2: thay bằng `tap-02-rua-tay` và `rua-tay-xa-phong.mp4`. Tập 3: `tap-03-rau-cu` và `rau-cu-di-dieu-hanh.mp4`. Tập 4: `tap-04-don-do-choi` và `don-do-choi-ve-nha.mp4`. Tập 5: `tap-05-chuc-ngu-ngon` và `chuc-ngu-ngon.mp4`.

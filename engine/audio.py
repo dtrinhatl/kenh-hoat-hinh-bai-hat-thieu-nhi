@@ -8,7 +8,7 @@ R=44100; FP=5.0
 d=sys.argv[1]; song=json.load(open(f"{d}/song.json")); B=60/song["bpm"]; TTS=os.getenv("TTS","espeak")
 NM={'C':0,'D':2,'E':4,'F':5,'G':7,'A':9,'B':11}
 midi=lambda n:NM[n[0]]+12*(int(n[1])+1); hz=lambda m:440*2**((m-69)/12)
-VO=dict(na=(275,1.10),bong=(205,1.0),sau=(380,1.22))   # (cao độ TB Hz, độ co giãn formant)
+VO=dict(na=(275,1.10),bong=(205,1.0),sau=(380,1.22),trang=(140,.93)); SOFT=song.get("soft",False)   # (cao độ TB Hz, độ co giãn formant)
 _v=None
 def tts(text,rate=1.0):
     global _v
@@ -23,7 +23,7 @@ def tts(text,rate=1.0):
 def ana(x):
     f,t=pw.harvest(x,R,f0_floor=70,f0_ceil=500,frame_period=FP); return f,pw.cheaptrick(x,f,t,R),pw.d4c(x,f,t,R)
 def warp(sp,k):
-    n=sp.shape[1]; src=np.arange(n)/k; i=src.astype(int); w=src-i; j=np.minimum(i+1,n-1); return sp[:,i]*(1-w)+sp[:,j]*w
+    n=sp.shape[1]; src=np.arange(n)/k; i=np.minimum(src.astype(int),n-1); w=np.clip(src-i,0,1); j=np.minimum(i+1,n-1); return sp[:,i]*(1-w)+sp[:,j]*w
 def syn(f,sp,ap): return pw.synthesize(f,np.ascontiguousarray(sp),np.ascontiguousarray(ap),R,FP)
 def speak(who,text,rate=1.0):
     f,sp,ap=ana(tts(text,rate)); m,k=VO[who]; v=f>0; g=np.exp(np.log(f[v]).mean())
@@ -87,7 +87,7 @@ N=int((t+.0)*R); vox=np.zeros(N+R)
 def put(b,y,at):
     i=max(0,int(at*R)); y=y[:len(b)-i]; b[i:i+len(y)]+=y
 with ThreadPoolExecutor(4 if TTS=="espeak" else 1) as ex:
-    for (T,*_),(y,on) in zip(jobs,ex.map(lambda j:sing(*j[1:]),jobs)): put(vox,y,T-on)
+    for (T,*_),(y,on) in zip(jobs,ex.map(lambda j:sing(*j[1:]),jobs)): put(vox,y*next((s.get("quiet",.92 if SOFT else 1) for s,c in zip(song["sections"],secs) if c["start"]<=T<c["end"]),1),T-on)
 for s,sc in zip(song["sections"],secs):
     if s["type"]!="talk": continue
     rate=.8 if TTS=="piper" else 1.0
@@ -112,10 +112,11 @@ def whoosh():
 FX=dict(boing=lambda:swp(190,330,.5,.18,.35,13)*.16,pop=lambda:swp(420,1300,.09,.05)*.2,whoosh=lambda:whoosh()*.13,up=lambda:swp(420,1500,.7,1.2,.03,7)*.07,down=lambda:swp(1500,300,.8,1.2,.03,7)*.08,drum=lambda:swp(130,58,.35,.12)*.3,ding=lambda:(swp(2093,2093,.8,.25)+swp(3136,3136,.8,.2)+swp(4186,4186,.8,.15))*.04)
 def sfx(k,at): put(fx,FX[k](),max(0,at))
 for l in talks:
-    if l["who"]=="sau": sfx("boing",l["start"]-.35)
+    if SOFT: sfx("ding",l["start"]-.3)
+    elif l["who"]=="sau": sfx("boing",l["start"]-.35)
     elif l["start"]>5: sfx("pop",l["start"]-.2)
 for s,sc in zip(song["sections"],secs):
-    if sc["start"]>0: sfx("whoosh",sc["start"]-.22)
+    if sc["start"]>0 and not SOFT: sfx("whoosh",sc["start"]-.22)
     if s["scene"] in("mirror","show2","power3","clean4"):
         for b in(16,20,24): sfx("ding",sc["start"]+b*B)
     if s["scene"]=="brush": sfx("up",sc["start"]+24*B)
@@ -131,11 +132,18 @@ for s,sc in zip(song["sections"],secs):
 # --- hoà âm MIDI
 CHD=dict(C=[48,52,55],F=[53,57,60],G=[55,59,62],Am=[57,60,64]); mf=mido.MidiFile(ticks_per_beat=480); ev=[]
 def note(ch,m,at,du,ve): ev.extend([(at,1,mido.Message('note_on',channel=ch,note=m,velocity=ve)),(at+du,0,mido.Message('note_off',channel=ch,note=m))])
-PR={0:24,1:32,2:9,3:45,4:48,5:61,6:13}; b0=0
+PR={0:24,1:32,2:9,3:45,4:48,5:61,6:13,7:46,8:10}; b0=0
 for s in song["sections"]:
     bars=s.get("bars",8); sg=s["type"]=="song"; ck=s.get("chords") or ("C F G C".split()*2 if s["type"]=="talk" else ["F","C"]); dn=s["type"]=="dance"; full=s["id"].startswith("dk") or dn; sg=sg or dn; sh=s.get("shift",0)
     for b in range(bars):
         c=[x+sh for x in CHD[ck[b]]]; o=b0+b*4
+        if SOFT:                                   # hát ru: đàn hạc rải, dàn dây, hộp nhạc, không trống
+            for k,x in enumerate([0,1,2,3,4,3,2,1]): note(7,(c+[c[0]+12,c[1]+12])[x],o+k*.5,.9,58 if k==0 else 44)
+            for x in c: note(4,x+12,o,3.95,34)
+            note(1,c[0]-12,o,3.6,44)
+            if not sg and b%2==0:
+                for k,x in enumerate([2,1,0]): note(8,c[x]+24,o+k,1.2,46)
+            continue
         for q in range(4):
             if sg:
                 note(1,c[0]-12 if q%2==0 else c[2]-24+(12 if c[2]<60 else 0),o+q,.8,88)
@@ -160,8 +168,8 @@ for s in song["sections"]:
     if sg:
         for li,l in enumerate(s["lines"]):
             du=[1,1,2,1,1,2] if len(l["notes"])==6 else [1]*6+[2]; o=b0+li*8
-            for nn,q in zip(l["notes"],du): note(2,midi(nn)+12+sh,o,q*.9,60 if full else 44); o+=q
-        for k in range(4): note(9,[48,47,45,49][k],b0+bars*4-1+k*.25,.2,78)
+            for nn,q in zip(l["notes"],du): note(8 if SOFT else 2,midi(nn)+12+sh,o,q*.9,60 if full else 44); o+=q
+        for k in range(0 if SOFT else 4): note(9,[48,47,45,49][k],b0+bars*4-1+k*.25,.2,78)
     b0+=bars*4
 tr=mido.MidiTrack(); mf.tracks.append(tr); tr.append(mido.MetaMessage('set_tempo',tempo=mido.bpm2tempo(song["bpm"])))
 for ch,p in PR.items(): tr.append(mido.Message('program_change',channel=ch,program=p))
@@ -178,8 +186,8 @@ mrms=np.sqrt((mus**2).mean()); mus=mus/mrms*.055*g[:,None]
 wet=np.zeros(N)
 for ms,a in((37,.16),(71,.11),(113,.07)): q=int(ms*R/1000); wet[q:]+=vox[:-q]*a
 if os.getenv("VOX"): sf.write(os.environ["VOX"],vox/abs(vox).max()*.8,R)
-mix=mus+(vox+wet+fx[:N])[:,None]; mix=np.tanh(mix*1.5)/1.5; fade=int(1.0*R); mix[-fade:]*=np.linspace(1,0,fade)[:,None]; mix*=.89/abs(mix).max()
+mix=mus+(vox+wet+fx[:N])[:,None]; mix=np.tanh(mix*1.5)/1.5; fade=int((3.0 if SOFT else 1.0)*R); mix[-fade:]*=np.linspace(1,0,fade)[:,None]; mix*=.89/abs(mix).max()
 sf.write(f"{d}/audio.wav",mix,R); sf.write(f"{d}/nhac-nen.wav",mus/abs(mus).max()*.8,R)
 fps=24; n=int(t*fps); h=R//fps; env=[float(np.sqrt((vox[int(i*R/fps):int(i*R/fps)+h]**2).mean())) for i in range(n)]; mx=np.percentile(env,97)
-json.dump(dict(title=song["title"],ep=song.get("ep",1),duration=t,fps=fps,bpm=song["bpm"],sections=secs,lyrics=words,talks=talks,shouts=shouts,env=[round(min(1,e/mx),2) for e in env]),open(f"{d}/timeline.json","w"),ensure_ascii=False)
+json.dump(dict(title=song["title"],ep=song.get("ep",1),soft=SOFT,duration=t,fps=fps,bpm=song["bpm"],sections=secs,lyrics=words,talks=talks,shouts=shouts,env=[round(min(1,e/mx),2) for e in env]),open(f"{d}/timeline.json","w"),ensure_ascii=False)
 print("dài",t,"s; tiếng hát",len(jobs),"tiếng")

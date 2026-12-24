@@ -1,0 +1,384 @@
+{
+ "title": "Chúc Ngủ Ngon",
+ "bpm": 80,
+ "ep": 5,
+ "soft": true,
+ "sections": [
+  {
+   "id": "mo-dau",
+   "scene": "hook5",
+   "type": "talk",
+   "bars": 6,
+   "lines": [
+    {
+     "who": "bong",
+     "text": "Suỵt! Các bạn ơi, tối nay ông trăng đi đâu mất rồi?"
+    },
+    {
+     "who": "trang",
+     "text": "Ú òa! Ta trốn sau đám mây đây!"
+    },
+    {
+     "who": "na",
+     "text": "Ông trăng ơi, ông hát ru bé đi!"
+    }
+   ]
+  },
+  {
+   "id": "loi-1",
+   "scene": "night5",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Ông trăng tròn ngoài cửa sổ",
+     "notes": [
+      "G4",
+      "G4",
+      "E4",
+      "F4",
+      "A4",
+      "F4"
+     ]
+    },
+    {
+     "text": "Vì sao nhỏ nháy mắt chào",
+     "notes": [
+      "E4",
+      "G4",
+      "E4",
+      "B4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Cún Bông ngáp một cái to",
+     "notes": [
+      "C5",
+      "A4",
+      "C5",
+      "F4",
+      "C5",
+      "A4"
+     ]
+    },
+    {
+     "text": "Bé Na ngáp theo lúc nào",
+     "notes": [
+      "B4",
+      "G4",
+      "B4",
+      "G4",
+      "C5",
+      "E4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-1",
+   "scene": "dream5",
+   "type": "song",
+   "chords": [
+    "C",
+    "G",
+    "Am",
+    "F",
+    "F",
+    "C",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Ngủ ngon nhé, ngủ ngon nào",
+     "notes": [
+      "E4",
+      "G4",
+      "C5",
+      "D4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Mơ bay tới những vì sao",
+     "notes": [
+      "A4",
+      "A4",
+      "C5",
+      "A4",
+      "F4",
+      "A4"
+     ]
+    },
+    {
+     "text": "Mẹ ở đây, bố cũng đây",
+     "notes": [
+      "F4",
+      "F4",
+      "A4",
+      "C5",
+      "G4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Ôm bé thật ấm suốt đêm này",
+     "notes": [
+      "G4",
+      "B4",
+      "D4",
+      "G4",
+      "C5",
+      "E4",
+      "C4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chuan-bi",
+   "scene": "bed5",
+   "type": "talk",
+   "bars": 5,
+   "lines": [
+    {
+     "who": "trang",
+     "text": "Răng đánh chưa? Đồ chơi dọn chưa? Gấu Bông đâu rồi?"
+    },
+    {
+     "who": "na",
+     "text": "Dạ, xong hết rồi ạ! Oáp!"
+    },
+    {
+     "who": "bong",
+     "text": "Tớ chưa buồn ngủ đâu nhé! Khò khò khò!"
+    }
+   ]
+  },
+  {
+   "id": "loi-2",
+   "scene": "bye5",
+   "type": "song",
+   "chords": [
+    "C",
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Chào ngôi nhà, chào chiếc ghế",
+     "notes": [
+      "E4",
+      "G4",
+      "E4",
+      "F4",
+      "C5",
+      "A4"
+     ]
+    },
+    {
+     "text": "Chào quyển sách, chào gối mềm",
+     "notes": [
+      "E4",
+      "E4",
+      "C5",
+      "D4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Nhắm đôi mắt, thở thật khẽ",
+     "notes": [
+      "C5",
+      "A4",
+      "C5",
+      "F4",
+      "F4",
+      "A4"
+     ]
+    },
+    {
+     "text": "Giấc mơ đến thật êm đềm",
+     "notes": [
+      "B4",
+      "G4",
+      "B4",
+      "E4",
+      "E4",
+      "C4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-2",
+   "scene": "dream5",
+   "type": "song",
+   "chords": [
+    "C",
+    "G",
+    "Am",
+    "F",
+    "F",
+    "C",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Ngủ ngon nhé, ngủ ngon nào",
+     "notes": [
+      "E4",
+      "G4",
+      "C5",
+      "D4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Mơ bay tới những vì sao",
+     "notes": [
+      "A4",
+      "A4",
+      "C5",
+      "A4",
+      "F4",
+      "A4"
+     ]
+    },
+    {
+     "text": "Mẹ ở đây, bố cũng đây",
+     "notes": [
+      "F4",
+      "F4",
+      "A4",
+      "C5",
+      "G4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Ôm bé thật ấm suốt đêm này",
+     "notes": [
+      "G4",
+      "B4",
+      "D4",
+      "G4",
+      "C5",
+      "E4",
+      "C4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dk-3",
+   "scene": "sleep5",
+   "type": "song",
+   "chords": [
+    "C",
+    "G",
+    "Am",
+    "F",
+    "F",
+    "C",
+    "G",
+    "C"
+   ],
+   "lines": [
+    {
+     "text": "Ngủ ngon nhé, ngủ ngon nào",
+     "notes": [
+      "E4",
+      "G4",
+      "C5",
+      "D4",
+      "B4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Mơ bay tới những vì sao",
+     "notes": [
+      "A4",
+      "A4",
+      "C5",
+      "A4",
+      "F4",
+      "A4"
+     ]
+    },
+    {
+     "text": "Mẹ ở đây, bố cũng đây",
+     "notes": [
+      "F4",
+      "F4",
+      "A4",
+      "C5",
+      "G4",
+      "G4"
+     ]
+    },
+    {
+     "text": "Ôm bé thật ấm suốt đêm này",
+     "notes": [
+      "G4",
+      "B4",
+      "D4",
+      "G4",
+      "C5",
+      "E4",
+      "C4"
+     ]
+    }
+   ],
+   "quiet": 0.8
+  },
+  {
+   "id": "ket",
+   "scene": "last5",
+   "type": "talk",
+   "bars": 5,
+   "lines": [
+    {
+     "who": "na",
+     "text": "Chúc ông trăng ngủ ngon! Chúc các bạn ngủ ngon!"
+    },
+    {
+     "who": "bong",
+     "text": "Khò khò! Đừng chải nhầm cái đuôi! Khò khò!"
+    },
+    {
+     "who": "trang",
+     "text": "Ngủ ngon nhé, các bé yêu!"
+    }
+   ]
+  },
+  {
+   "id": "the-ket",
+   "scene": "end5",
+   "type": "end",
+   "bars": 2,
+   "lines": []
+  }
+ ]
+}

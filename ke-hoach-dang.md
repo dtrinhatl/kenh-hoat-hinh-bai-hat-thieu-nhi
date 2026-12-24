@@ -6,9 +6,9 @@
 | Thứ Ba 29/12 | Rửa Tay Xà Phòng | Có video |
 | Thứ Sáu 1/1 | Rau Củ Đi Diễu Hành | Có video |
 | Thứ Ba 5/1 | Dọn Đồ Chơi Về Nhà | Có video |
-| Thứ Sáu 8/1 | Chúc Ngủ Ngon | Có lời |
+| Thứ Sáu 8/1 | Chúc Ngủ Ngon | Có video |
 
-Playlist: "Bé Na & Cún Bông | Nhạc Thiếu Nhi". Lời đã chốt của tập 1–4 nằm trong thư mục từng tập.
+Playlist: "Bé Na & Cún Bông | Nhạc Thiếu Nhi". Lời đã chốt của tập 1–5 nằm trong thư mục từng tập.
 
 Lời theo cùng khuôn với bài 1 (câu 6 tiếng, câu cuối điệp khúc 7 tiếng).
 
